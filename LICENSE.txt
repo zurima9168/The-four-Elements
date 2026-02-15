@@ -1,1 +1,7 @@
-You can view the code but not edit or use it.
+Copyright (c) 2026 Zurima9168
+
+All rights reserved.
+
+The source code of this project is publicly visible for viewing purposes only.
+You are NOT permitted to copy, modify, redistribute, compile, reuse,
+or incorporate this code into any other project without explicit written permission.
