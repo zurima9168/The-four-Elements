@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "eee"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:dirt"
+    },
+    "b": {
+      "item": "minecraft:grass_block"
+    },
+    "c": {
+      "item": "minecraft:diamond"
+    },
+    "d": {
+      "item": "minecraft:golden_sword"
+    },
+    "e": {
+      "item": "minecraft:bone_meal"
+    }
+  },
+  "result": {
+    "item": "the_four_elements:bladeof_nature",
+    "count": 1
+  }
+}
